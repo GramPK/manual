@@ -24,17 +24,17 @@ sudo apt install -y wget ca-certificates
 2. Download and install the latest version.
 
 ```Bash
-wget https://repo.anaconda.com/archive/Anaconda3-<version>-Linux-x86_64.sh
-sudo bash Anaconda3-<version>-Linux-x86_64.sh
+wget https://repo.anaconda.com/archive/Anaconda3-{VERSION}-Linux-x86_64.sh
+sudo bash Anaconda3-{VERSION}-Linux-x86_64.sh
 ```
 
-* Installation directory = /home/<user>/anaconda3
+* Installation directory = /home/{USER}/anaconda3
 
 3. Close the Ubuntu terminal.
 4. Open the .bashrc file.
 5. Add the following line and save the file.
 
-export PATH=$PATH:/home/<user>/anaconda3/bin
+export PATH=$PATH:/home/{USER}/anaconda3/bin
 
 6. Reopen the Ubuntu terminal and run the following command.
 
