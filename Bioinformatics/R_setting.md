@@ -29,7 +29,7 @@
 3. Click "DOWNLOAD RSTUIO DESKTOP...".
 4. Install R studio.
 
-# Install packages
+# 2. Install packages
 ```R
 install.packages("tidyverse")
 install.packages("growthcurver")
