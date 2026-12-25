@@ -106,8 +106,8 @@
 
 # 4. Primer design
 - The overhang sequence should be equal to or shorter than half of the attached region length (overhang:attached region <= 1:2).
-- Design primers with a melting temperature (Tm) of at least 55 degree.
-- The Tm difference between the forward and reverse primers should be less than 10 degree.
+- Design primers with a melting temperature (T<sub>m</sub>) of at least 55<sup>o</sup>C.
+- The Tm difference between the forward and reverse primers should be less than 10<sup>o</sup>C.
 - The GC content should be 40-60%.
 - The primer-dimer score should be -10 or lower.
 - If restriction enzyme digestion is required at the primer ends, add a 6 bp 5' overhang upstream of the restriction enzyme recognition sequence.
