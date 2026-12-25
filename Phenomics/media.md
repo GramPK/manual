@@ -45,12 +45,12 @@
 # 6. HEPES-buffered basal medium (HBBM)
 
 | Component | Amounts (per L) |
-|-----------|---------------|
+|-----------|-----------------|
 | 20X basal medium (see [6.1](#61-20x-basal-medium)) | 50 mL |
 | 2 M HEPES | 10 mL |
 | Yeast extract | 2.0 g |
-| Trace mineral | 10 mL |
-| L-Cysteine•HCl | 0.5 g |
+| Trace element solution (see [6.2](#62-trace-element-solution)) | 10 mL |
+| L-Cysteine・HCl | 0.5 g |
 | 0.1% Resazurin | 200 uL |
 | Vitamin solution | 10 mL |
 | 1 M KH<sub>2</sub>PO<sub>4</sub> (pH 7.0) | 10 mL |
@@ -59,4 +59,29 @@
 - Vitamin solution and 1 M KH<sub>2</sub>PO<sub>4</sub> are added after autoclaving.
 
 ## 6.1. 20X basal medium
-test
+
+| Component | Amounts (g/L) |
+|-----------|---------------|
+| NaCl | 18.0 |
+| MgSO<sub>4</sub>・7H<sub>2</sub>O | 6.4 |
+| CaCl<sub>2</sub> | 3.0 |
+| NH<sub>4</sub>Cl | 20.0 |
+
+## 6.2. Trace element solution
+
+| Component | Amounts (g/L) |
+|-----------|---------------|
+| Nitrilotriacetic acid (NTA) | 1.500 |
+| FeSO<sub>4</sub>・7H<sub>2</sub>O | 0.100 |
+| MnCl<sub>2</sub>・4H<sub>2</sub>O | 0.100 |
+| CoCl<sub>2</sub>・6H<sub>2</sub>O | 0.170 |
+| ZnCl<sub>2</sub> | 0.100 |
+| CaCl<sub>2</sub>・6H<sub>2</sub>O | 0.100 |
+| CuCl<sub>2</sub>・2H<sub>2</sub>O | 0.020 |
+| H<sub>3</sub>BO<sub>3</sub> | 0.010 |
+| Na<sub>2</sub>MoO<sub>4</sub> | 0.010 |
+| Na<sub>2</sub>SeO<sub>3</sub> | 0.017 |
+| NiCl<sub>2</sub>・6H<sub>2</sub>O | 0.026 |
+| NaCl | 1.000 |
+
+- First, add NTA and adjust pH to 7.0.
