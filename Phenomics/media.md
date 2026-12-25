@@ -57,6 +57,7 @@
 
 - N<sub>2</sub> purging is required.
 - Vitamin solution and 1 M KH<sub>2</sub>PO<sub>4</sub> are added after autoclaving.
+- Proper substrate should be supplied.
 
 ## 6.1. 20X basal medium
 
@@ -68,6 +69,7 @@
 | NH<sub>4</sub>Cl | 20.0 |
 
 ## 6.2. Trace element solution
+### 6.2.1. For *Eubacterium* spp.
 
 | Component | Amounts (g/L) |
 |-----------|---------------|
@@ -83,6 +85,27 @@
 | Na<sub>2</sub>SeO<sub>3</sub> | 0.017 |
 | NiCl<sub>2</sub>・6H<sub>2</sub>O | 0.026 |
 | NaCl | 1.000 |
+
+- First, add NTA and adjust pH to 7.0.
+
+### 6.2.2. For *Thermotoga* spp. and *Fervidobacterium* spp.
+
+| Component | Amounts (g/L) |
+|-----------|---------------|
+| Nitrilotriacetic acid (NTA) | 2.000 |
+| ZnSO<sub>4</sub>・7H<sub>2</sub>O | 0.180 |
+| MgSO<sub>4</sub>・7H<sub>2</sub>O | 3.000 |
+| MnSO<sub>4</sub>・2H<sub>2</sub>O | 0.500 |
+| NaCl | 1.000 |
+| FeSO<sub>4</sub>・7H<sub>2</sub>O | 0.100 |
+| H<sub>3</sub>BO<sub>3</sub> | 0.010 |
+| CoSO<sub>4</sub>・7H<sub>2</sub>O | 0.180 |
+| CuSO<sub>4</sub>・5H<sub>2</sub>O | 0.010 |
+| CaCl<sub>2</sub>・2H<sub>2</sub>O | 0.100 |
+| KAl(SO<sub>4</sub>)<sub>2</sub>・12H<sub>2</sub>O | 0.100 |
+| Na<sub>2</sub>SeO<sub>3</sub>・5H<sub>2</sub>O | 0.001 |
+| NiCl<sub>2</sub>・6H<sub>2</sub>O | 0.025 |
+| Na<sub>2</sub>MoO<sub>4</sub>・2H<sub>2</sub>O | 0.010 |
 
 - First, add NTA and adjust pH to 7.0.
 
@@ -102,3 +125,38 @@
 | Lipoic acid | 5.0 |
 
 - Cyanocobalamine could be omitted for *Thermotoga* spp. and *Fervidobacterium* spp..
+
+# 7. Carbonate-buffered basal medium (CBBM)
+
+| Component | Amounts (per L) |
+|-----------|-----------------|
+| 20X basal medium (see [6.1](#61-20x-basal-medium)) | 50 mL |
+| Yeast extract | 2.0 g |
+| Trace element solution (see [6.2](#62-trace-element-solution)) | 10 mL |
+| NaHCO<sub>3</sub> | 2.1 g |
+| L-Cysteine・HCl | 0.5 g |
+| 0.1% Resazurin | 200 uL |
+| Vitamin solution (see [6.3](#63-vitamin-solution)) | 10 mL |
+| 1 M KH<sub>2</sub>PO<sub>4</sub> (pH 7.0) | 10 mL |
+
+- N<sub>2</sub> purging is required.
+- Vitamin solution and 1 M KH<sub>2</sub>PO<sub>4</sub> are added after autoclaving.
+- CO<sub>2</sub> should be supplied to adjust pH.
+- Proper substrate should be supplied.
+
+# 8. modified *Thermotoga*-*Fervidobacterium* (TF) medium
+
+| Component | Amounts (per L) |
+|-----------|-----------------|
+| KH<sub>2</sub>PO<sub>4</sub> | 1.60 g |
+| NaH<sub>2</sub>PO<sub>4</sub>・H<sub>2</sub>O | 0.80 g |
+| MgSO<sub>4</sub>・7H<sub>2</sub>O | 0.16 g |
+| NH<sub>4</sub>Cl | 0.10 g |
+| 0.1% Resazurin | 1 mL |
+| Trace element solution (see [6.2](#62-trace-element-solution)) | 10 mL |
+| Vitamin solution (see [6.3](#63-vitamin-solution)) | 10 mL |
+| 25% Na<sub>2</sub>S・9H<sub>2</sub>O (pH 7.0) | 3 mL |
+
+- N<sub>2</sub> purging is required.
+- Trace element solution, vitamin solution and 25% Na<sub>2</sub>S・9H<sub>2</sub>O are added after autoclaving.
+- Proper substrate should be supplied.
