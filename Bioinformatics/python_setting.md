@@ -58,3 +58,11 @@ conda deactivate
 1. Access "https://www.anaconda.com/download/success?reg=skipped".
 2. Download "64-bit (Apple silicon) graphical installer" at "Anaconda Distribution" section.
 3. Install the file.
+
+## 2.2. Install packages
+```Bash
+conda create -n plasmid python pip
+conda activate plasmid
+pip install dna_features_viewer
+conda deactivate
+```
