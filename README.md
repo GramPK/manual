@@ -7,3 +7,7 @@
 - R ([Basic setup](Bioinformatics/R_setting.md))
 
 - [Sequence alignment-MAFFT](Bioinformatics/MAFFT.md)
+
+## 2. Phenomics
+- Media composition
+- [Cell stock preparation](Phenomics/cell_stock.md)
