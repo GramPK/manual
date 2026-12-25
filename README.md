@@ -10,4 +10,5 @@
 
 ## 2. Phenomics
 - Media composition
+  - [Potato Dextrose (PD) medium](Phenomics/media.md#1-potato-dextorse-pd-medium)
 - [Cell stock preparation](Phenomics/cell_stock.md)
