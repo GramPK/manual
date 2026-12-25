@@ -22,3 +22,7 @@
   - [BM medium (DSMZ 1192)](Phenomics/media.md#10-bm-medium-dsmz-1192)
  
 - [Cell stock preparation](Phenomics/cell_stock.md)
+
+## 3. Genomics
+- PCR conditions
+  - [Q5 High-Fidelity DNA Polymerase (NEB #M0491)](Genomics/PCR.md#1-q5-high-fidelity-dna-polymerase-neb-m0491)
