@@ -1,6 +1,4 @@
-# Contents
-
-## 1. Bioinformatics
+# 1. Bioinformatics
 - Python ([Basic setup](Bioinformatics/python_setting.md))
   - [DNA visualization-DNA features viewer](Bioinformatics/dna_features_viewer.py)
 
@@ -8,7 +6,7 @@
 
 - [Sequence alignment-MAFFT](Bioinformatics/MAFFT.md)
 
-## 2. Phenomics
+# 2. Phenomics
 - Media composition
   - [Potato Dextrose (PD) medium](Phenomics/media.md#1-potato-dextorse-pd-medium)
   - [YPD medium](Phenomics/media.md#2-ypd-medium)
@@ -23,7 +21,7 @@
  
 - [Cell stock preparation](Phenomics/cell_stock.md)
 
-## 3. Genomics
+# 3. Genomics
 - Polymerase chain reaction (PCR)
   - [Q5 High-Fidelity DNA Polymerase (NEB #M0491)](Genomics/PCR.md#1-q5-high-fidelity-dna-polymerase-neb-m0491)
   - [EmeraldAmp PCR Master Mix (TaKaRa #RR300A)](Genomics/PCR.md#2-emeraldamp-pcr-master-mix-takara-rr300a)
@@ -31,10 +29,10 @@
   - [Primer design](Genomics/PCR.md#4-primer-design)
   - [Troubleshooting](Genomics/PCR.md#5-troubleshooting)
  
-## 4. Transcriptomics
+# 4. Transcriptomics
 
-## 5. Proteomics
+# 5. Proteomics
 
-## 6. Metabolomics
+# 6. Metabolomics
 
-## 7. etc.
+# 7. etc.
