@@ -54,6 +54,7 @@
 | 0.1% Resazurin | 200 uL |
 | Vitamin solution (see [6.3](#63-vitamin-solution)) | 10 mL |
 | 1 M KH<sub>2</sub>PO<sub>4</sub> (pH 7.0) | 10 mL |
+| pH 7.0 | adjust with NaOH |
 
 - N<sub>2</sub> purging is required.
 - Vitamin solution and 1 M KH<sub>2</sub>PO<sub>4</sub> are added after autoclaving.
@@ -156,7 +157,30 @@
 | Trace element solution (see [6.2](#62-trace-element-solution)) | 10 mL |
 | Vitamin solution (see [6.3](#63-vitamin-solution)) | 10 mL |
 | 25% Na<sub>2</sub>S・9H<sub>2</sub>O (pH 7.0) | 3 mL |
+| pH 7.0 | |
 
 - N<sub>2</sub> purging is required.
 - Trace element solution, vitamin solution and 25% Na<sub>2</sub>S・9H<sub>2</sub>O are added after autoclaving.
 - Proper substrate should be supplied.
+
+# 9. Modified bacto marine broth (DSMZ 514d)
+
+| Component | Amounts (g/L) |
+|-----------|---------------|
+| Difco marine broth (Difco2216) | 37.4 |
+| Pancreatic digest of casein | 1.0 |
+| Soja peptone | 1.0 |
+| Malt extract | 1.0 |
+| pH 7.5 | |
+
+- For strains DSM 21373, DSM 21449, DSM 21450, DSM 21621, and DSM 21632:
+  - NaCl 100.0 g/L
+  - MnSO<sub>4</sub> 10.0 mg/L
+
+# 10. BM medium (DSMZ 1192)
+| Component | Amounts (per L) |
+|-----------|-----------------|
+| Difco marine broth (Difco2216) | 37.4 g |
+| Biotin | 20.0 µg |
+| Vitamin B12 | 1.0 µg |
+| Methanol | 4.0 mL |
