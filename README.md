@@ -24,7 +24,7 @@
 - [Cell stock preparation](Phenomics/cell_stock.md)
 
 ## 3. Genomics
-- PCR conditions
+- Polymerase chain reaction (PCR)
   - [Q5 High-Fidelity DNA Polymerase (NEB #M0491)](Genomics/PCR.md#1-q5-high-fidelity-dna-polymerase-neb-m0491)
 
 ## 4. Transcriptomics
