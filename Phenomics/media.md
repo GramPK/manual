@@ -52,7 +52,7 @@
 | Trace element solution (see [6.2](#62-trace-element-solution)) | 10 mL |
 | L-Cysteine・HCl | 0.5 g |
 | 0.1% Resazurin | 200 uL |
-| Vitamin solution | 10 mL |
+| Vitamin solution (see [6.3](#63-vitamin-solution)) | 10 mL |
 | 1 M KH<sub>2</sub>PO<sub>4</sub> (pH 7.0) | 10 mL |
 
 - N<sub>2</sub> purging is required.
@@ -85,3 +85,20 @@
 | NaCl | 1.000 |
 
 - First, add NTA and adjust pH to 7.0.
+
+## 6.3. Vitamin solution
+
+| Component | Amounts (mg/L) |
+|-----------|----------------|
+| Biotin | 2.0 |
+| Folic acid | 2.0 |
+| Pyridoxin・HCl | 10.0 |
+| Thiamin・HCl | 5.0 |
+| Rivoflavin | 5.0 |
+| Nicotinic acid | 5.0 |
+| Calcium pantothenate | 5.0 |
+| Cyanocobalamine | 0.1 |
+| *⍴*-aminobenzoic acid | 5.0 |
+| Lipoic acid | 5.0 |
+
+- Cyanocobalamine could be omitted for *Thermotoga* spp. and *Fervidobacterium* spp..
