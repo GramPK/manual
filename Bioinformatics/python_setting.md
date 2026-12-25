@@ -56,5 +56,5 @@ conda deactivate
 # 2. for mac
 ## 2.1. Install Anaconda
 1. Access "https://www.anaconda.com/download/success?reg=skipped".
-2. Download "Anaconda Distribution".
+2. Download "64-bit (Apple silicon) graphical installer" at "Anaconda Distribution" section.
 3. Install the file.
