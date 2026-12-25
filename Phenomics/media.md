@@ -46,7 +46,7 @@
 
 | Component | Amounts (per L) |
 |-----------|---------------|
-| 20X basal medium (see [6.1](Phenomics/media.md## 6.1.-20X-basl-medium) | 50 mL |
+| 20X basal medium (see [6.1](Phenomics/media.md#61-20X-basl-medium) | 50 mL |
 | 2 M HEPES | 10 mL |
 | Yeast extract | 2.0 g |
 | Trace mineral | 10 mL |
