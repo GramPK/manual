@@ -27,6 +27,9 @@
 - Polymerase chain reaction (PCR)
   - [Q5 High-Fidelity DNA Polymerase (NEB #M0491)](Genomics/PCR.md#1-q5-high-fidelity-dna-polymerase-neb-m0491)
   - [EmeraldAmp PCR Master Mix (TaKaRa #RR300A)](Genomics/PCR.md#2-emeraldamp-pcr-master-mix-takara-rr300a)
+  - [PrimeSTAR HS DNA Polymerase (TaKaRa #R010A)](Genomics/PCR.md#3-primestar-hs-dna-polymerase-takara-r010a)
+  - [Primer design](Genomics/PCR.md#4-primer-design)
+  - [Troubleshooting](Genomics/PCR.md#5-troubleshooting)
  
 ## 4. Transcriptomics
 
