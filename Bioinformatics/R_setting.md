@@ -24,10 +24,9 @@
 6. Run the downloaded file for install R.
 
 ### 1.2.2. Install R studio
-1. Access "https://posit.co/download/rstudio-desktop".
-2. Select macOS version.
-3. Click "DOWNLOAD RSTUIO DESKTOP...".
-4. Install R studio.
+1. Access "https://docs.posit.co/ide/user/download.html".
+2. Click "Download for macOS".
+3. Install R studio.
 
 # 2. Install packages
 ```R
