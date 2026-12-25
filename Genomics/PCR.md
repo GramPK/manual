@@ -66,7 +66,7 @@
 5. 72<sup>o</sup>C, 2 min
 6. 4-10<sup>o</sup>C, hold
 
-3. PrimeSTAR HS DNA Polymerase (TaKaRa #R010A)
+# 3. PrimeSTAR HS DNA Polymerase (TaKaRa #R010A)
 
   3.1. DNA amount
 
@@ -129,26 +129,15 @@
 
     (7) 4-10 degree, hold
 
+# 4. Primer design
+- The overhang sequence should be equal to or shorter than half of the attached region length (overhang:attached region <= 1:2).
+- Design primers with a melting temperature (Tm) of at least 55 degree.
+- The Tm difference between the forward and reverse primers should be less than 10 degree.
+- The GC content should be 40-60%.
+- The primer-dimer score should be -10 or lower.
+- If restriction enzyme digestion is required at the primer ends, add a 6 bp 5' overhang upstream of the restriction enzyme recognition sequence.
 
-4. Primer design
-
-  - The overhang sequence should be equal to or shorter than half of the attached region length (overhang:attached region <= 1:2).
-
-  - Design primers with a melting temperature (Tm) of at least 55 degree.
-
-  - The Tm difference between the forward and reverse primers should be less than 10 degree.
-
-  - The GC content should be 40-60%.
-
-  - The primer-dimer score should be -10 or lower.
-
-  - If restriction enzyme digestion is required at the primer ends, add a 6 bp 5' overhang upstream of the restriction enzyme recognition sequence.
-
-
-5. Troubleshooting
-
-  - Check the primer sequences and design.
-
-  - Determine the Tm based on the primer-template annealing region only.
-
-  - Perform gradient PCR to optimize the annealing temperature.
+# 5. Troubleshooting
+- Check the primer sequences and design.
+- Determine the Tm based on the primer-template annealing region only.
+- Perform gradient PCR to optimize the annealing temperature.
