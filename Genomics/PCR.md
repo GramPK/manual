@@ -67,67 +67,42 @@
 6. 4-10<sup>o</sup>C, hold
 
 # 3. PrimeSTAR HS DNA Polymerase (TaKaRa #R010A)
+## 3.1. DNA amount
+- Human genomic DNA: 5 – 200 ng
+- E. coli genomic DNA: 100 pg – 100 ng
+- cDNA library: 1– 200 ng
+- Lambda DNA: 10 pg– 10 ng
+- Plasmid DNA: 10 pg – 1 ng
 
-  3.1. DNA amount
+## 3.2. Composition
 
-    Human genomic DNA 5 - 200 ng
+| Component | Amounts (µL/50 µL) |
+|-----------|--------------------|
+| 5X PrimeSTAR Buffer (Mg<sup>2+</sup> Plus) | 10.0 |
+| Template DNA | see [3.1](#31-dna-amount) |
+| 10 µM Forward Primer | 1.0 |
+| 10 µM Reverse Primer | 1.0 |
+| dNTP Mixture (2.5 mM each) | 4.0 |
+| PrimeSTAR HS DNA Polymerase (2.5 U/µL) | 0.5 |
 
-    E. coli genomic DNA 100 pg - 100 ng
+##  3.3. 3 step PCR
+1. 98<sup>o</sup>C, 30 sec
+2. 98<sup>o</sup>C, 10 sec
+3. 50–68<sup>o</sup>C, 5 sec
+4. 72<sup>o</sup>C, 1 min/kb
+5. Repeat steps 2–4 for 30 cycles
+6. 72<sup>o</sup>C, 2 min
+7. 4-10<sup>o</sup>C, hold
 
-    cDNA library 1 - 200 ng
+##  3.4. 2 step PCR
+- If T<sub>m</sub> values of primers are higher than 68<sup>o</sup>C, 2 step PCR could be tried. 
 
-    Lambda DNA 10 pg - 10 ng
-
-    Plasmid DNA 10 pg - 1 ng
-
-
-  3.2. Composition
-
-    5X PrimeSTAR Buffer (Mg2+ Plus) 10 uL
-
-    Template DNA x uL (see 3.1)
-
-    10 uM Forward Primer 1 uL
-
-    10 uM Reverse Primer 1 uL
-
-    dNTP Mixture (2.5 mM each) 4 uL
-
-    PrimeSTAR HS DNA Polymerase (2.5 U/uL) 0.5 uL
-
-    DIW up to 50 uL
-
-
-  3.3. 3 step PCR
-
-    (1) 98 degree, 30 sec
-
-    (2) 98 degree, 10 sec
-
-    (3) 55-68 degree, 5 sec
-
-    (4) 72 degree, 1 min/kb
-
-    (5) Repeat steps (2)-(4) for 30 cycles
-
-    (6) 72 degree, 2 min
-
-    (7) 4-10 degree, hold
-
-
-  3.4. 2 step PCR
-
-    (1) 98 degree, 30 sec
-
-    (2) 98 degree, 10 sec
-
-    (3) 68 degree, 1 min/kb
-
-    (5) Repeat steps (2)-(3) for 30 cycles
-
-    (6) 72 degree, 2 min
-
-    (7) 4-10 degree, hold
+1. 98<sup>o</sup>C, 30 sec
+2. 98<sup>o</sup>C, 10 sec
+3. 68<sup>o</sup>C, 1 min/kb
+4. Repeat steps 2–3 for 30 cycles
+5. 72<sup>o</sup>C, 2 min
+6. 4-10<sup>o</sup>C, hold
 
 # 4. Primer design
 - The overhang sequence should be equal to or shorter than half of the attached region length (overhang:attached region <= 1:2).
