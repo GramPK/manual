@@ -114,5 +114,5 @@
 
 # 5. Troubleshooting
 - Check the primer sequences and design.
-- Determine the Tm based on the primer-template annealing region only.
+- Determine the T<sub>m</sub> based on the primer-template annealing region only.
 - Perform gradient PCR to optimize the annealing temperature.
