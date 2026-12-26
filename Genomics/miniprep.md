@@ -17,11 +17,11 @@
 8. Centrifuge for 30 sec at 13,000 rpm.
 9. Remove the column, discard the pass-through, and re-insert the column to the collection tube.
 10. (Optional) In case of *endA+* strains, apply Buffer AW 500 uL and centrifuge for 30 sec at 13,000 rpm. Remove the column, discard the pass-through, and re-insert the column to the collection tube.
-> - Before using for the first time, asd absolute ethanol (ACS grade or better) into Buffer AW as indicated on the bottle.  
+> - Before using for the first time, add absolute ethanol (ACS grade or better) into Buffer AW as indicated on the bottle.  
 > - *endA+* strain: BL21(DE3), CJ236, HB101, JM83, JM101, JM110, LE392, MC1061, NM series, P2392 PR series, RR1, TB1, TG1, BMH71-18, ES1301, wild-type and etc.
 
 11. Apply Buffer PW 700 uL and centrifuge for 30 sec at 13,000 rpm.
-> - Before using for the first time, asd absolute ethanol (ACS grade or better) into Buffer PW as indicated on the bottle.
+> - Before using for the first time, add absolute ethanol (ACS grade or better) into Buffer PW as indicated on the bottle.
 
 12. Remove the column, discard the pass-through, and re-insert the column to the collection tube.
 13. Centrifuge for an additional 1 min to remove residual wash buffer.
