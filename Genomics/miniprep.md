@@ -1,12 +1,12 @@
 # GeneAll #101-110, 101-150, 101-102
 - Binding capacity: 30 ug
 - Add RNase A to Buffer S1 before first use.
-- If precipitated material has formed in Buffer S2 before use, heat to dissolve at 37 degree.
+- If precipitated material has formed in Buffer S2 before use, heat to dissolve at 37<sup>o</sup>C.
 - Before using for the first time, asd absolute ethanol (ACS grade or better) into Buffer AW and PW as indicated on the bottle.
 
 1. Cultivate the cell (2-10 mL) until stationary phase.
 2. Centrifuge the cell at 13,000 rpm for 1 min in e-tube.
-3. Add Buffer S1 250 uL and resuspend pelleted cells thoroughly by vortexing. In case of Gram-positive bacteria, lysozyme (10 mg/mL) could be treated at 37 degree for 10 min in Buffer S1.
+3. Add Buffer S1 250 uL and resuspend pelleted cells thoroughly by vortexing. In case of Gram-positive bacteria, lysozyme (10 mg/mL) could be treated at 37<sup>o</sup>C for 10 min in Buffer S1.
 4. Add Buffer S2 250 uL and mix by inverting the tube 4 times. Do not incubate for more than 5 min.
 5. Add Buffer S3 350 uL and immediately mix by inverting the tube 4-6 times.
 6. Centrifuge for 10 min at 13,000 rpm.
