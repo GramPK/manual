@@ -28,6 +28,8 @@
   - [PrimeSTAR HS DNA Polymerase (TaKaRa #R010A)](Genomics/PCR.md#3-primestar-hs-dna-polymerase-takara-r010a)
   - [Primer design](Genomics/PCR.md#4-primer-design)
   - [Troubleshooting](Genomics/PCR.md#5-troubleshooting)
+
+- [Plasmid extraction (GeneAll #101-110, 101-150, 101-102)](Genomics/miniprep.md)
  
 # 4. Transcriptomics
 
