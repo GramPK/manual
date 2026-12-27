@@ -26,8 +26,9 @@
   - [Q5 High-Fidelity DNA Polymerase (NEB #M0491)](Genomics/PCR.md#1-q5-high-fidelity-dna-polymerase-neb-m0491)
   - [EmeraldAmp PCR Master Mix (TaKaRa #RR300A)](Genomics/PCR.md#2-emeraldamp-pcr-master-mix-takara-rr300a)
   - [PrimeSTAR HS DNA Polymerase (TaKaRa #R010A)](Genomics/PCR.md#3-primestar-hs-dna-polymerase-takara-r010a)
-  - [Primer design](Genomics/PCR.md#4-primer-design)
-  - [Troubleshooting](Genomics/PCR.md#5-troubleshooting)
+  - [*TaKaRa Ex Taq* (TaKaRa #RR001A)](Genomics/PCR.md#4-takara-ex-taq-takara-rr001a)
+  - [Primer design](Genomics/PCR.md#5-primer-design)
+  - [Troubleshooting](Genomics/PCR.md#6-troubleshooting)
 
 - [Plasmid extraction (GeneAll #101-110, 101-150, 101-102)](Genomics/miniprep.md)
  
