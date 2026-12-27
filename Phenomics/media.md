@@ -42,17 +42,59 @@
 | Glucose | 5 |
 | NaCl | 5 |
 
-# 6. HEPES-buffered basal medium (HBBM)
+# 6. EM-1
+
+| Component | Amounts (per L) |
+|-----------|---------------|
+| Yeast extract | 1.00 g |
+| NaCl | 2.00 g |
+| KH<sub>2</sub>PO<sub>4</sub> | 0.50 g |
+| K<sub>2</sub>HPO<sub>4</sub> | 0.10 g |
+| (NH<sub>4</sub>)<sub>2</sub>SO<sub>4</sub> | 1.00 g |
+| NaHCO<sub>3</sub> | 0.50 g |
+| KBr | 0.10 g |
+| H<sub>3</sub>BO<sub>3</sub> | 0.03 g |
+| KCl | 0.10 g |
+| MgCl<sub>2</sub>・6H<sub>2</sub>O | 0.50 g |
+| MgSO<sub>4</sub>・7H<sub>2</sub>O | 0.80 g |
+| CaCl<sub>2</sub>・2H<sub>2</sub>O | 0.10 g |
+| SrCl<sub>2</sub>・6H<sub>2</sub>O | 0.03 g |
+| Na<sub>2</sub>SeO<sub>3</sub> | 0.02 mg |
+| Trace element solution (see [6.1](#61-trace-element-solution)) | 10 mL |
+| Vitamin solution | 10 mL |
+
+## 6.1. Trace element solution (per L)
+
+| Component | *Escherichia coli* | *Eubacterium* spp. | *Thermotoga* spp. and *Fervidobacterium* spp. |
+|-----------|--------------------|--------------------|-----------------------------------------------|
+| Nitrilotriacetic acid (NTA) | 1.50 g | 1.50 g | 2.00 g |
+| CaCl<sub>2</sub>・2H<sub>2</sub>O | 0.10 g | 0.07 g | 0.10 g |
+| CoCl<sub>2</sub>・6H<sub>2</sub>O | 0.18 g | 0.17 g | 0.15 g |
+| CuSO<sub>4</sub>・5H<sub>2</sub>O | 0.01 g | 0.03 g | 0.01 g |
+| FeSO<sub>4</sub>・7H<sub>2</sub>O | 0.10 g | 0.10 g | 0.10 g |
+| H<sub>3</sub>BO<sub>3</sub> | 0.01 g | 0.01 g | 0.01 g |
+| KAl(SO<sub>4</sub>)<sub>2・12H<sub>2</sub>O | 0.02 g | - | 0.10 g |
+| MgSO<sub>4</sub>・7H<sub>2</sub>O | 3.00 g | - | 3.00 g |
+| MnSO<sub>4</sub>・H<sub>2</sub>O | 0.50 g | 0.09 g | 0.45 g |
+| Na<sub>2</sub>MoO<sub>4</sub> | 0.01 g | 0.01 g | 0.01 g |
+| Na<sub>2</sub>SeO<sub>3</sub> | 0.3 mg | 0.02 g | 0.7 mg |
+| NaCl | 1.00 g | 1.00 g | 1.00 g |
+| NiCl<sub>2</sub>・6H<sub>2</sub>O | 0.03 g | 0.03 g | 0.03 g |
+| ZnSO<sub>4</sub>・7H<sub>2</sub>O | 0.18 g | 0.21 g | 0.18 g |
+
+- First, add NTA and adjust pH to 7.0.
+
+# 7. HEPES-buffered basal medium (HBBM)
 
 | Component | Amounts (per L) |
 |-----------|-----------------|
-| 20X basal medium (see [6.1](#61-20x-basal-medium)) | 50 mL |
+| 20X basal medium (see [7.1](#71-20x-basal-medium)) | 50 mL |
 | 2 M HEPES | 10 mL |
 | Yeast extract | 2.0 g |
-| Trace element solution (see [6.2](#62-trace-element-solution)) | 10 mL |
+| Trace element solution (see [6.1](#61-trace-element-solution)) | 10 mL |
 | L-Cysteine・HCl | 0.5 g |
 | 0.1% Resazurin | 200 uL |
-| Vitamin solution (see [6.3](#63-vitamin-solution)) | 10 mL |
+| Vitamin solution (see [7.3](#73-vitamin-solution)) | 10 mL |
 | 1 M KH<sub>2</sub>PO<sub>4</sub> (pH 7.0) | 10 mL |
 | pH 7.0 | adjust with NaOH |
 
@@ -60,7 +102,7 @@
 - Vitamin solution and 1 M KH<sub>2</sub>PO<sub>4</sub> are added after autoclaving.
 - Proper substrate should be supplied.
 
-## 6.1. 20X basal medium
+## 7.1. 20X basal medium
 
 | Component | Amounts (g/L) |
 |-----------|---------------|
@@ -69,48 +111,7 @@
 | CaCl<sub>2</sub> | 3.0 |
 | NH<sub>4</sub>Cl | 20.0 |
 
-## 6.2. Trace element solution
-### 6.2.1. For *Eubacterium* spp.
-
-| Component | Amounts (g/L) |
-|-----------|---------------|
-| Nitrilotriacetic acid (NTA) | 1.500 |
-| FeSO<sub>4</sub>・7H<sub>2</sub>O | 0.100 |
-| MnCl<sub>2</sub>・4H<sub>2</sub>O | 0.100 |
-| CoCl<sub>2</sub>・6H<sub>2</sub>O | 0.170 |
-| ZnCl<sub>2</sub> | 0.100 |
-| CaCl<sub>2</sub>・6H<sub>2</sub>O | 0.100 |
-| CuCl<sub>2</sub>・2H<sub>2</sub>O | 0.020 |
-| H<sub>3</sub>BO<sub>3</sub> | 0.010 |
-| Na<sub>2</sub>MoO<sub>4</sub> | 0.010 |
-| Na<sub>2</sub>SeO<sub>3</sub> | 0.017 |
-| NiCl<sub>2</sub>・6H<sub>2</sub>O | 0.026 |
-| NaCl | 1.000 |
-
-- First, add NTA and adjust pH to 7.0.
-
-### 6.2.2. For *Thermotoga* spp. and *Fervidobacterium* spp.
-
-| Component | Amounts (g/L) |
-|-----------|---------------|
-| Nitrilotriacetic acid (NTA) | 2.000 |
-| ZnSO<sub>4</sub>・7H<sub>2</sub>O | 0.180 |
-| MgSO<sub>4</sub>・7H<sub>2</sub>O | 3.000 |
-| MnSO<sub>4</sub>・2H<sub>2</sub>O | 0.500 |
-| NaCl | 1.000 |
-| FeSO<sub>4</sub>・7H<sub>2</sub>O | 0.100 |
-| H<sub>3</sub>BO<sub>3</sub> | 0.010 |
-| CoSO<sub>4</sub>・7H<sub>2</sub>O | 0.180 |
-| CuSO<sub>4</sub>・5H<sub>2</sub>O | 0.010 |
-| CaCl<sub>2</sub>・2H<sub>2</sub>O | 0.100 |
-| KAl(SO<sub>4</sub>)<sub>2</sub>・12H<sub>2</sub>O | 0.100 |
-| Na<sub>2</sub>SeO<sub>3</sub>・5H<sub>2</sub>O | 0.001 |
-| NiCl<sub>2</sub>・6H<sub>2</sub>O | 0.025 |
-| Na<sub>2</sub>MoO<sub>4</sub>・2H<sub>2</sub>O | 0.010 |
-
-- First, add NTA and adjust pH to 7.0.
-
-## 6.3. Vitamin solution
+## 7.3. Vitamin solution
 
 | Component | Amounts (mg/L) |
 |-----------|----------------|
@@ -127,17 +128,17 @@
 
 - Cyanocobalamine could be omitted for *Thermotoga* spp. and *Fervidobacterium* spp..
 
-# 7. Carbonate-buffered basal medium (CBBM)
+# 8. Carbonate-buffered basal medium (CBBM)
 
 | Component | Amounts (per L) |
 |-----------|-----------------|
-| 20X basal medium (see [6.1](#61-20x-basal-medium)) | 50 mL |
+| 20X basal medium (see [7.1](#71-20x-basal-medium)) | 50 mL |
 | Yeast extract | 2.0 g |
-| Trace element solution (see [6.2](#62-trace-element-solution)) | 10 mL |
+| Trace element solution (see [6.1](#61-trace-element-solution)) | 10 mL |
 | NaHCO<sub>3</sub> | 2.1 g |
 | L-Cysteine・HCl | 0.5 g |
 | 0.1% Resazurin | 200 uL |
-| Vitamin solution (see [6.3](#63-vitamin-solution)) | 10 mL |
+| Vitamin solution (see [7.3](#73-vitamin-solution)) | 10 mL |
 | 1 M KH<sub>2</sub>PO<sub>4</sub> (pH 7.0) | 10 mL |
 
 - N<sub>2</sub> purging is required.
@@ -145,7 +146,7 @@
 - CO<sub>2</sub> should be supplied to adjust pH.
 - Proper substrate should be supplied.
 
-# 8. modified *Thermotoga*-*Fervidobacterium* (TF) medium
+# 9. modified *Thermotoga*-*Fervidobacterium* (TF) medium
 
 | Component | Amounts (per L) |
 |-----------|-----------------|
@@ -154,8 +155,8 @@
 | MgSO<sub>4</sub>・7H<sub>2</sub>O | 0.16 g |
 | NH<sub>4</sub>Cl | 0.10 g |
 | 0.1% Resazurin | 1 mL |
-| Trace element solution (see [6.2](#62-trace-element-solution)) | 10 mL |
-| Vitamin solution (see [6.3](#63-vitamin-solution)) | 10 mL |
+| Trace element solution (see [6.1](#61-trace-element-solution)) | 10 mL |
+| Vitamin solution (see [7.3](#73-vitamin-solution)) | 10 mL |
 | 25% Na<sub>2</sub>S・9H<sub>2</sub>O (pH 7.0) | 3 mL |
 | pH 7.0 | |
 
@@ -163,7 +164,7 @@
 - Trace element solution, vitamin solution and 25% Na<sub>2</sub>S・9H<sub>2</sub>O are added after autoclaving.
 - Proper substrate should be supplied.
 
-# 9. Modified bacto marine broth (DSMZ 514d)
+# 10. Modified bacto marine broth (DSMZ 514d)
 
 | Component | Amounts (g/L) |
 |-----------|---------------|
@@ -177,7 +178,7 @@
   - NaCl 100.0 g/L
   - MnSO<sub>4</sub> 10.0 mg/L
 
-# 10. BM medium (DSMZ 1192)
+# 11. BM medium (DSMZ 1192)
 | Component | Amounts (per L) |
 |-----------|-----------------|
 | Difco marine broth (Difco2216) | 37.4 g |
@@ -185,16 +186,16 @@
 | Vitamin B12 | 1.0 µg |
 | Methanol | 4.0 mL |
 
-# 11. GYP glucose-yeast-peptone medium (DSMZ 852)
+# 12. GYP glucose-yeast-peptone medium (DSMZ 852)
 | Component | Amounts (per L) |
 |-----------|-----------------|
 | Glucose | 20 g |
 | Yeast extract | 10 g |
 | Peptone (tryptic) | 10 g |
 | Na-acetate | 10 g |
-| Salt solution (see [11.1](#111-salt-solution) | 5 mL |
+| Salt solution (see [12.1](#121-salt-solution) | 5 mL |
 
-## 11.1. Salt solution
+## 12.1. Salt solution
 
 | Component | Amounts (g/L) |
 |-----------|---------------|
