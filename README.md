@@ -18,6 +18,7 @@
   - [modified *Thermotoga*-*Fervidobacterium* (TF) medium](Phenomics/media.md#8-modified-thermotoga-fervidobacterium-tf-medium)
   - [Modified bacto marine broth (DSMZ 514d)](Phenomics/media.md#9-modified-bacto-marine-broth-dsmz-514d)
   - [BM medium (DSMZ 1192)](Phenomics/media.md#10-bm-medium-dsmz-1192)
+  - [GYP glucose-yeast-peptone medium (DSMZ 852)](Phenomics/media.md#11-gyp-glucose-yeast-peptone-medium-dsmz-852)
  
 - [Cell stock preparation](Phenomics/cell_stock.md)
 
