@@ -104,7 +104,38 @@
 5. 72<sup>o</sup>C, 2 min
 6. 4-10<sup>o</sup>C, hold
 
-# 4. Primer design
+# 4. *TaKaRa Ex Taq* (TaKaRa #RR001A)
+## 4.1. Composition
+
+| Component | Amounts (µL/50 µL) |
+|-----------|--------------------|
+| 10X Ex Taq Buffer | 5.0 |
+| Template DNA | < 500 ng |
+| 10 µM Forward Primer | 1.0 |
+| 10 µM Reverse Primer | 1.0 |
+| dNTP Mixture (2.5 mM each) | 4.0 |
+| TaKaRa Ex Taq (5 U/µL) | 0.25 |
+
+##  4.2. 3 step PCR
+1. 94<sup>o</sup>C, 30 sec
+2. 98<sup>o</sup>C, 10 sec
+3. 50–68<sup>o</sup>C, 30 sec
+4. 72<sup>o</sup>C, 1 min/kb
+5. Repeat steps 2–4 for 30 cycles
+6. 72<sup>o</sup>C, 2 min
+7. 4-10<sup>o</sup>C, hold
+
+##  4.3. 2 step PCR
+- If T<sub>m</sub> values of primers are higher than 68<sup>o</sup>C, 2 step PCR could be tried. 
+
+1. 94<sup>o</sup>C, 30 sec
+2. 98<sup>o</sup>C, 10 sec
+3. 68<sup>o</sup>C, 1 min/kb
+4. Repeat steps 2–3 for 30 cycles
+5. 72<sup>o</sup>C, 2 min
+6. 4-10<sup>o</sup>C, hold
+
+# 5. Primer design
 - The overhang sequence should be equal to or shorter than half of the attached region length (overhang:attached region <= 1:2).
 - Design primers with a melting temperature (T<sub>m</sub>) of at least 55<sup>o</sup>C.
 - The Tm difference between the forward and reverse primers should be less than 10<sup>o</sup>C.
@@ -112,7 +143,7 @@
 - The primer-dimer score should be -10 or lower.
 - If restriction enzyme digestion is required at the primer ends, add a 6 bp 5' overhang upstream of the restriction enzyme recognition sequence.
 
-# 5. Troubleshooting
+# 6. Troubleshooting
 - Check the primer sequences and design.
 - Determine the T<sub>m</sub> based on the primer-template annealing region only.
 - Perform gradient PCR to optimize the annealing temperature.
