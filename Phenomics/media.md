@@ -184,3 +184,21 @@
 | Biotin | 20.0 µg |
 | Vitamin B12 | 1.0 µg |
 | Methanol | 4.0 mL |
+
+# 11. GYP glucose-yeast-peptone medium (DSMZ 852)
+| Component | Amounts (per L) |
+|-----------|-----------------|
+| Glucose | 20 g |
+| Yeast extract | 10 g |
+| Peptone (tryptic) | 10 g |
+| Na-acetate | 10 g |
+| Salt solution (see [11.1](#111-salt-solution) | 5 mL |
+
+## 11.1. Salt solution
+
+| Component | Amounts (g/L) |
+|-----------|---------------|
+| MgSO<sub>4</sub>・7H<sub>2</sub>O | 40 |
+| MnSO<sub>4</sub>・4H<sub>2</sub>O | 2 |
+| FeSO<sub>4</sub>・7H<sub>2</sub>O | 2 |
+| NaCl | 2 |
