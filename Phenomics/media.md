@@ -60,7 +60,7 @@
 | CaCl<sub>2</sub>・2H<sub>2</sub>O | 0.10 g |
 | SrCl<sub>2</sub>・6H<sub>2</sub>O | 0.03 g |
 | Na<sub>2</sub>SeO<sub>3</sub> | 0.02 mg |
-| Trace element solution (see [6.1](#61-trace-element-solution)) | 10 mL |
+| Trace element solution (see [6.1](#61-trace-element-solution-per-l)) | 10 mL |
 | Vitamin solution | 10 mL |
 
 ## 6.1. Trace element solution (per L)
@@ -91,7 +91,7 @@
 | 20X basal medium (see [7.1](#71-20x-basal-medium)) | 50 mL |
 | 2 M HEPES | 10 mL |
 | Yeast extract | 2.0 g |
-| Trace element solution (see [6.1](#61-trace-element-solution)) | 10 mL |
+| Trace element solution (see [6.1](#61-trace-element-solution-per-l)) | 10 mL |
 | L-Cysteine・HCl | 0.5 g |
 | 0.1% Resazurin | 200 uL |
 | Vitamin solution (see [7.3](#73-vitamin-solution)) | 10 mL |
@@ -134,7 +134,7 @@
 |-----------|-----------------|
 | 20X basal medium (see [7.1](#71-20x-basal-medium)) | 50 mL |
 | Yeast extract | 2.0 g |
-| Trace element solution (see [6.1](#61-trace-element-solution)) | 10 mL |
+| Trace element solution (see [6.1](#61-trace-element-solution-per-l)) | 10 mL |
 | NaHCO<sub>3</sub> | 2.1 g |
 | L-Cysteine・HCl | 0.5 g |
 | 0.1% Resazurin | 200 uL |
@@ -155,7 +155,7 @@
 | MgSO<sub>4</sub>・7H<sub>2</sub>O | 0.16 g |
 | NH<sub>4</sub>Cl | 0.10 g |
 | 0.1% Resazurin | 1 mL |
-| Trace element solution (see [6.1](#61-trace-element-solution)) | 10 mL |
+| Trace element solution (see [6.1](#61-trace-element-solution-per-l)) | 10 mL |
 | Vitamin solution (see [7.3](#73-vitamin-solution)) | 10 mL |
 | 25% Na<sub>2</sub>S・9H<sub>2</sub>O (pH 7.0) | 3 mL |
 | pH 7.0 | |
