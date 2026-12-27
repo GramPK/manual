@@ -53,7 +53,7 @@
 
 - Each solution is mixed after sterilizing.
 
-# 6.1. M9 minimal salts medium
+## 6.1. M9 minimal salts medium
 
 | Component | Amounts (g/L) |
 |-----------|---------------|
