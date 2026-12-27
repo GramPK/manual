@@ -61,7 +61,9 @@
 | SrCl<sub>2</sub>・6H<sub>2</sub>O | 0.03 g |
 | Na<sub>2</sub>SeO<sub>3</sub> | 0.02 mg |
 | Trace element solution (see [6.1](#61-trace-element-solution-per-l)) | 10 mL |
-| Vitamin solution | 10 mL |
+| Vitamin solution (see [6.2](#62-vitamin-solution)) | 10 mL |
+
+- Vitamin solution is added after autoclaving.
 
 ## 6.1. Trace element solution (per L)
 
@@ -84,6 +86,24 @@
 
 - First, add NTA and adjust pH to 7.0.
 
+## 6.2. Vitamin solution
+
+| Component | Amounts (mg/L) |
+|-----------|----------------|
+| Biotin | 2.0 |
+| Folic acid | 2.0 |
+| Pyridoxin・HCl | 10.0 |
+| Thiamine・HCl | 5.0 (5.5 for *E. coli*) |
+| Rivoflavin | 5.0 |
+| Nicotinic acid | 5.0 |
+| Calcium pantothenate | 5.0 |
+| Cyanocobalamine | 0.1 |
+| *⍴*-aminobenzoic acid | 5.0 |
+| Lipoic acid | 5.0 |
+
+- Lipoic acid could be omitted for *E.coli*.
+- Cyanocobalamine could be omitted for *Thermotoga* spp. and *Fervidobacterium* spp..
+
 # 7. HEPES-buffered basal medium (HBBM)
 
 | Component | Amounts (per L) |
@@ -94,7 +114,7 @@
 | Trace element solution (see [6.1](#61-trace-element-solution-per-l)) | 10 mL |
 | L-Cysteine・HCl | 0.5 g |
 | 0.1% Resazurin | 200 uL |
-| Vitamin solution (see [7.3](#73-vitamin-solution)) | 10 mL |
+| Vitamin solution (see [6.2](#62-vitamin-solution)) | 10 mL |
 | 1 M KH<sub>2</sub>PO<sub>4</sub> (pH 7.0) | 10 mL |
 | pH 7.0 | adjust with NaOH |
 
@@ -111,23 +131,6 @@
 | CaCl<sub>2</sub> | 3.0 |
 | NH<sub>4</sub>Cl | 20.0 |
 
-## 7.3. Vitamin solution
-
-| Component | Amounts (mg/L) |
-|-----------|----------------|
-| Biotin | 2.0 |
-| Folic acid | 2.0 |
-| Pyridoxin・HCl | 10.0 |
-| Thiamin・HCl | 5.0 |
-| Rivoflavin | 5.0 |
-| Nicotinic acid | 5.0 |
-| Calcium pantothenate | 5.0 |
-| Cyanocobalamine | 0.1 |
-| *⍴*-aminobenzoic acid | 5.0 |
-| Lipoic acid | 5.0 |
-
-- Cyanocobalamine could be omitted for *Thermotoga* spp. and *Fervidobacterium* spp..
-
 # 8. Carbonate-buffered basal medium (CBBM)
 
 | Component | Amounts (per L) |
@@ -138,7 +141,7 @@
 | NaHCO<sub>3</sub> | 2.1 g |
 | L-Cysteine・HCl | 0.5 g |
 | 0.1% Resazurin | 200 uL |
-| Vitamin solution (see [7.3](#73-vitamin-solution)) | 10 mL |
+| Vitamin solution (see [6.2](#62-vitamin-solution)) | 10 mL |
 | 1 M KH<sub>2</sub>PO<sub>4</sub> (pH 7.0) | 10 mL |
 
 - N<sub>2</sub> purging is required.
@@ -156,12 +159,12 @@
 | NH<sub>4</sub>Cl | 0.10 g |
 | 0.1% Resazurin | 1 mL |
 | Trace element solution (see [6.1](#61-trace-element-solution-per-l)) | 10 mL |
-| Vitamin solution (see [7.3](#73-vitamin-solution)) | 10 mL |
+| Vitamin solution (see [6.2](#62-vitamin-solution)) | 10 mL |
 | 25% Na<sub>2</sub>S・9H<sub>2</sub>O (pH 7.0) | 3 mL |
 | pH 7.0 | |
 
 - N<sub>2</sub> purging is required.
-- Trace element solution, vitamin solution and 25% Na<sub>2</sub>S・9H<sub>2</sub>O are added after autoclaving.
+- Vitamin solution and 25% Na<sub>2</sub>S・9H<sub>2</sub>O are added after autoclaving.
 - Proper substrate should be supplied.
 
 # 10. Modified bacto marine broth (DSMZ 514d)
