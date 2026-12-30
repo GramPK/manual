@@ -33,6 +33,8 @@
   - [Primer design](Genomics/PCR.md#5-primer-design)
   - [Troubleshooting](Genomics/PCR.md#6-troubleshooting)
 
+- [Agarose gel electrophoresis](Genomics/AGE.md)
+
 - [Plasmid extraction (GeneAll #101-110, 101-150, 101-102)](Genomics/miniprep.md)
  
 # 4. Transcriptomics
