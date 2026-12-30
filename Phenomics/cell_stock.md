@@ -5,5 +5,5 @@
 
 # 2. Fungal glycerol stock
 1. Cultivate the fungus on solid medium until conidiation occurs.
-2. Gently add 20% glycerol to the conidiating culture and suspend the conidia using a sterile loop.
+2. Gently add 25% glycerol to the conidiating culture and suspend the conidia using a 1 mL syringe barrel.
 3. Transfer the conidial suspension to labeled cryovials and store at -80<sup>o</sup>C until use.
