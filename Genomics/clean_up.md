@@ -1,5 +1,6 @@
 # DNA purification (Expin CleanUp SV Mini, GeneAll #113-102)
 * Recover DNA size: 40 bp – 10 kb
+* Binding capacity: up to 10 µg
 
 1. Add 10 volumes of Buffer NR to 1 volume of the sample and mix well.
 2. Transfer the mixture to a Column Type D (mini).
