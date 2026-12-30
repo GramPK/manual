@@ -35,7 +35,7 @@
 
 - [Agarose gel electrophoresis](Genomics/AGE.md)
 
-- [DNA purification (GeneAll #113-102](Genomics/clean_up.md)
+- [DNA purification (GeneAll #113-102)](Genomics/clean_up.md)
 
 - [Plasmid extraction (GeneAll #101-110, 101-150, 101-102)](Genomics/miniprep.md)
  
