@@ -37,6 +37,9 @@
 
 - [DNA purification (GeneAll #113-102)](Genomics/clean_up.md)
 
+- Ligation
+  - [Gibson assembly](Genomics/ligation.md#1-gibson-assembly)
+
 - [Plasmid extraction (GeneAll #101-110, 101-150, 101-102)](Genomics/miniprep.md)
  
 # 4. Transcriptomics
